@@ -1,0 +1,15 @@
+# Build artifacts
+/target/
+/rpc_server/target/
+
+# Editor/venv
+/.venv/
+/.cargo/
+__pycache__/
+*.pyc
+
+# Runtime state
+/.d2ctl/
+
+# OS cruft
+.DS_Store

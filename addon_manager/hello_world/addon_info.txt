@@ -1,0 +1,10 @@
+AddonInfo
+{
+    "version"        "1.0.0"
+    "IsPlayable"     "1"
+    
+    "Default_Keys"
+    {
+        "01"    "hello_world"
+    }
+}

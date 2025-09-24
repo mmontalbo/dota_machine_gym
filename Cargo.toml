@@ -1,0 +1,9 @@
+[workspace]
+members = [
+    "addon_manager",
+    "dmctl_cli",
+    "rpc_client",
+    "rpc_server",
+]
+default-members = ["addon_manager", "dmctl_cli", "rpc_client", "rpc_server"]
+resolver = "2"

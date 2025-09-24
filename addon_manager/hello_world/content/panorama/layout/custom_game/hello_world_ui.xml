@@ -1,0 +1,37 @@
+<root>
+    <styles>
+        <include src="file://{resources}/styles/custom_game/hello_world_ui.css" />
+    </styles>
+    <scripts>
+        <include src="file://{resources}/scripts/custom_game/hello_world_ui.js" />
+    </scripts>
+    <Panel class="HelloWorldRoot" hittest="false">
+        <Panel id="HelloWorldContainer" class="HelloWorldContainer">
+            <Label id="HelloWorldTitle" text="Hello World Addon" class="TitleText" />
+            
+            <Panel id="MessagePanel" class="MessagePanel">
+                <Label id="MessageText" text="Welcome to the Hello World addon!" class="MessageText" />
+            </Panel>
+            
+            <Panel id="ButtonContainer" class="ButtonContainer">
+                <Button id="GreetButton" class="HelloButton" onactivate="OnGreetButtonPressed()">
+                    <Label text="Say Hello!" />
+                </Button>
+                
+                <Button id="InfoButton" class="HelloButton" onactivate="OnInfoButtonPressed()">
+                    <Label text="Get Game Info" />
+                </Button>
+                
+                <Button id="HideButton" class="HelloButton" onactivate="OnHideButtonPressed()">
+                    <Label text="Hide UI" />
+                </Button>
+            </Panel>
+            
+            <Panel id="GameInfoPanel" class="GameInfoPanel">
+                <Label id="GameTimeLabel" text="Game Time: 0:00" class="InfoText" />
+                <Label id="PlayerCountLabel" text="Players: 0" class="InfoText" />
+                <Label id="GameStateLabel" text="State: Unknown" class="InfoText" />
+            </Panel>
+        </Panel>
+    </Panel>
+</root>

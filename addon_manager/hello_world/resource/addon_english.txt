@@ -1,0 +1,10 @@
+"lang"
+{
+    "Language"    "english"
+    "Tokens"
+    {
+        "addon_game_name"                "Hello World"
+        "addon_game_description"         "A simple Hello World addon for Dota 2"
+        "hello_world_message"            "Hello World from Dota 2!"
+    }
+}

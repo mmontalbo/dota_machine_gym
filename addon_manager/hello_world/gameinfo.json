@@ -1,0 +1,7 @@
+{
+    "GameInfo": {
+        "GameMode": "hello_world",
+        "MapName": "dota",
+        "Description": "Hello World Test Addon"
+    }
+}

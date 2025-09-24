@@ -1,0 +1,9 @@
+#!/usr/bin/env sh
+# Helper shim: run the dmctl CLI from the workspace root using any POSIX shell.
+set -eu
+
+# Resolve repository root relative to this script.
+ROOT=$(CDPATH= cd -- "$(dirname "$0")" && pwd)
+cd "$ROOT"
+
+exec cargo run -p dmctl -- "$@"
